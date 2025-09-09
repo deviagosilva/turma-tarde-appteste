@@ -1,4 +1,5 @@
 import 'package:appteste/contador_tela.dart';
+import 'package:appteste/lista_alunos.dart';
 import 'package:appteste/nova_tela.dart';
 import 'package:flutter/material.dart';
 
@@ -21,6 +22,7 @@ class MyApp extends StatelessWidget {
         '/': (context) => MyHomePage(title: ''),
         '/novatela': (context) => NovaTela(),
         '/contador': (context) => ContadorTela(),
+        '/lista': (context) => ListaAlunos(),
       },
     );
   }
@@ -62,7 +64,7 @@ class _MyHomePageState extends State<MyHomePage> {
               SizedBox(height: 20),
               ElevatedButton(
                 onPressed: () {
-                  Navigator.pushNamed(context, '/contador');
+                  Navigator.pushNamed(context, '/lista');
                 },
                 child: Padding(
                   padding: const EdgeInsets.all(20.0),
